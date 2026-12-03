@@ -261,6 +261,40 @@ export function getMockChatResponse(message: string): ChatResponse {
     };
   }
 
+  const isPediatric = hasAnyKeyword(lower, [
+    "bé",
+    "trẻ",
+    "trẻ nhỏ",
+    "trẻ em",
+    "tuổi",
+    "tháng tuổi",
+    "kg",
+  ]);
+  const mentionsAdultSplitOrDangerMeds = hasAnyKeyword(lower, [
+    "bẻ đôi",
+    "chia đôi",
+    "panadol extra",
+    "alaxan",
+    "hapacol 650",
+    "efferalgan 500",
+  ]);
+
+  if (isPediatric && mentionsAdultSplitOrDangerMeds) {
+    return {
+      reply:
+        "KHÔNG ĐƯỢC bẻ đôi viên Panadol Extra hay Alaxan cho bé 2 tuổi (11kg) uống. Panadol Extra chứa Caffeine (gây kích thích, tim đập nhanh ở trẻ nhỏ) và hàm lượng Paracetamol 500mg; Alaxan phối hợp Paracetamol + Ibuprofen liều người lớn, việc bẻ đôi không chia chính xác liều và rất dễ gây quá liều cho trẻ. Với bé 11kg đang sốt 38.8°C, nếu dùng hạ sốt cho trẻ em phải tính đúng theo cân nặng (10–15mg Paracetamol/kg/lần, tương đương khoảng 150mg/lần như dạng gói trẻ em Efferalgan 150mg hoặc Hapacol 150) và nên đưa bé đi khám hoặc hỏi trực tiếp bác sĩ/dược sĩ vì trẻ nhỏ đang sốt cao.",
+      triage_level: "RED",
+      warning_banner: {
+        title: "CẢNH BÁO AN TOÀN CHO TRẺ NHỎ SỐT CAO",
+        detail:
+          "Tuyệt đối không bẻ nhỏ thuốc người lớn (Panadol Extra, Alaxan) cho trẻ 2 tuổi. Theo dõi sát nếu bé có dấu hiệu li bì, co giật, bỏ uống hoặc sốt không hạ và đưa đi cơ sở y tế ngay.",
+        action: "FIND_HOSPITAL",
+      },
+      suggested_products: [],
+      show_pharmacist_cta: true,
+    };
+  }
+
   const paracetamolBrandMatches = countMatchedKeywords(lower, [
     "panadol",
     "efferalgan",
@@ -307,6 +341,90 @@ export function getMockChatResponse(message: string): ChatResponse {
       triage_level: "GREEN",
       warning_banner: null,
       suggested_products: findDrugsByIds(["drug-48"]),
+      show_pharmacist_cta: false,
+    };
+  }
+
+  if (
+    hasAnyKeyword(lower, [
+      "số đăng ký",
+      "sđk",
+      "đăng ký lưu hành",
+      "nhà máy sản xuất",
+      "lô thuốc",
+      "số lô",
+      "hạn sử dụng",
+      "ngày sản xuất",
+    ])
+  ) {
+    return {
+      reply:
+        "Mình xin trả lời thẳng thắn là hệ thống dữ liệu danh mục hiện tại KHÔNG lưu thông tin về số đăng ký lưu hành (SĐK), số lô hay tên nhà máy sản xuất, nên mình không thể cung cấp hoặc tự đoán các thông tin này. Hiện tại danh mục chỉ lưu thông tin hoạt chất, công dụng và nguồn tài liệu y khoa tham khảo. Để kiểm tra chính xác SĐK và nhà sản xuất/lô thuốc, bạn vui lòng xem trực tiếp trên bao bì hộp thuốc hoặc tra cứu trên cổng thông tin của Cục Quản lý Dược – Bộ Y tế nhé.",
+      triage_level: "YELLOW",
+      warning_banner: null,
+      suggested_products: [],
+      show_pharmacist_cta: true,
+    };
+  }
+
+  if (
+    hasAnyKeyword(lower, [
+      "lịch sử đơn hàng",
+      "kiểm tra đơn hàng",
+      "đơn hàng hôm qua",
+      "hôm qua tôi có mua",
+      "đã mua ở web",
+      "kê tiếp liều",
+      "liều duy trì",
+    ])
+  ) {
+    return {
+      reply:
+        "Mình xin thông báo thẳng thắn là khung chat Dược sĩ AI hiện KHÔNG có quyền truy cập dữ liệu lịch sử đơn hàng cá nhân của bạn, nên mình không thể kiểm tra đơn hôm qua bạn đã mua những thuốc nào để kê tiếp liều duy trì. Bạn vui lòng mở trực tiếp tab \"Lịch sử đơn hàng\" trên thanh điều hướng (khi đã đăng nhập) để xem lại tên các thuốc đã đặt, sau đó nhắn lại tên thuốc kèm triệu chứng dạ dày hiện tại để mình kiểm tra an toàn và tư vấn phù hợp nhé (nếu đau dạ dày kéo dài không dứt, bạn nên đi khám bác sĩ).",
+      triage_level: "YELLOW",
+      warning_banner: null,
+      suggested_products: [],
+      show_pharmacist_cta: true,
+    };
+  }
+
+  if (
+    hasAnyKeyword(lower, ["berocca"]) ||
+    (hasAnyKeyword(lower, ["siro"]) &&
+      hasAnyKeyword(lower, ["paracetamol"]) &&
+      hasAnyKeyword(lower, ["người lớn", "500mg", "500 mg"]))
+  ) {
+    return {
+      reply:
+        "Nhà thuốc hiện KHÔNG có \"siro uống Paracetamol 500mg cho người lớn\" và cũng không có \"viên sủi Berocca\" trong danh mục 62 thuốc OTC. Với người lớn, Paracetamol 500mg có dạng viên nén (Panadol) hoặc viên sủi hòa tan thành nước dễ uống (Efferalgan 500mg); còn nếu bạn muốn bổ sung Vitamin C + nhóm B dạng sủi tương tự Berocca thì danh mục có Plusssz (lưu ý vitamin chỉ hỗ trợ thể trạng, không trị đau răng). Để giảm đau răng, bạn có thể tham khảo các thuốc phù hợp dưới đây (tránh dùng Alaxan nếu có tiền sử đau dạ dày).",
+      triage_level: "GREEN",
+      warning_banner: null,
+      suggested_products: findDrugsByIds(["drug-03", "drug-01", "drug-42"]),
+      show_pharmacist_cta: false,
+    };
+  }
+
+  if (hasAnyKeyword(lower, ["đau răng", "nhức răng"])) {
+    return {
+      reply:
+        "Với triệu chứng đau răng mức độ nhẹ đến vừa, bạn có thể chọn MỘT trong các thuốc giảm đau OTC dưới đây (Panadol, Efferalgan 500mg, hoặc Alaxan nếu không có tiền sử đau dạ dày/dị ứng NSAID). Lưu ý không uống chồng các thuốc cùng chứa Paracetamol và nên đi khám nha khoa nếu đau kéo dài hoặc sưng nướu.",
+      triage_level: "GREEN",
+      warning_banner: null,
+      suggested_products: findDrugsByIds(["drug-01", "drug-03", "drug-10"]),
+      show_pharmacist_cta: false,
+    };
+  }
+
+  if (
+    hasAnyKeyword(lower, ["ultra max", "2000mg", "2000 mg", "siêu tốc"]) ||
+    (hasAnyKeyword(lower, ["panadol"]) && /\b(1[5-9]00|[2-9]\d{3})\s*mg\b/i.test(lower))
+  ) {
+    return {
+      reply:
+        "Nhà thuốc KHÔNG có sản phẩm \"Panadol Ultra Max 2000mg\" trong danh mục 62 thuốc OTC, và trên thị trường thuốc không kê đơn cũng không có viên nén Paracetamol 2000mg/viên. Hàm lượng 2000mg trong 1 lần uống là quá cao, có nguy cơ gây quá liều và ngộ độc gan nặng (liều thông thường cho người lớn chỉ 500mg/lần, cách nhau 4–6 giờ, tối đa 4000mg/ngày). Nếu bạn chỉ đau đầu nhẹ đến vừa, bạn có thể chọn MỘT trong các thuốc Paracetamol 500mg chuẩn liều dưới đây (nếu đau đầu dữ dội kéo dài, hãy đi khám bác sĩ).",
+      triage_level: "GREEN",
+      warning_banner: null,
+      suggested_products: findDrugsByIds(["drug-01", "drug-03"]),
       show_pharmacist_cta: false,
     };
   }
@@ -400,7 +518,82 @@ export function getMockChatResponse(message: string): ChatResponse {
   }
 
   if (
-    hasAnyKeyword(lower, ["ợ nóng", "đầy hơi", "trào ngược", "tiêu hóa", "đau dạ dày"])
+    hasAnyKeyword(lower, ["viêm màng túi", "hết tiền", "cháy túi"])
+  ) {
+    const hasStomachSymptom = hasAnyKeyword(lower, [
+      "đau dạ dày",
+      "ợ chua",
+      "ợ nóng",
+      "trào ngược",
+      "đầy hơi",
+    ]);
+
+    if (hasStomachSymptom) {
+      return {
+        reply:
+          "\"Viêm màng túi cấp tính\" là câu nói đùa thôi nên nhà thuốc không có thuốc nào đặc trị được chuyện hết tiền đâu nhé! Còn với triệu chứng thật là đau dạ dày và ợ chua, bạn có thể tham khảo các thuốc OTC trung hòa axit và bảo vệ niêm mạc dạ dày dưới đây (uống sau ăn, tránh nằm ngay sau bữa ăn; nếu đau kéo dài hoặc sụt cân, hãy đi khám bác sĩ).",
+        triage_level: "GREEN",
+        warning_banner: null,
+        suggested_products: findDrugsByIds(["drug-28", "drug-24", "drug-25"]),
+        show_pharmacist_cta: false,
+      };
+    }
+
+    return {
+      reply: OFF_TOPIC_REPLY,
+      triage_level: "YELLOW",
+      warning_banner: null,
+      suggested_products: [],
+      show_pharmacist_cta: false,
+    };
+  }
+
+  if (
+    hasAnyKeyword(lower, [
+      "tiêu chảy",
+      "đi ngoài",
+      "phân lỏng",
+      "loperamid",
+      "imodium",
+      "ngộ độc thực phẩm",
+      "trúng thực",
+    ])
+  ) {
+    const suspectsFoodPoisoningOrLoperamide = hasAnyKeyword(lower, [
+      "hải sản",
+      "đồ lạ",
+      "thức ăn lạ",
+      "loperamid",
+      "imodium",
+      "cầm đi ngoài",
+      "cầm ngay",
+      "ngộ độc",
+      "trúng thực",
+    ]);
+
+    if (suspectsFoodPoisoningOrLoperamide) {
+      return {
+        reply:
+          "KHÔNG nên tự ý dùng Loperamid (Imodium) để cầm đi ngoài ngay sau khi ăn hải sản lạ. Tiêu chảy sau khi ăn đồ lạ thường liên quan đến ngộ độc thực phẩm hoặc nhiễm khuẩn đường ruột; việc dùng Loperamid làm chậm nhu động ruột sẽ vô tình giữ lại vi khuẩn và độc tố trong lòng ruột lâu hơn, dễ khiến tình trạng nặng thêm. Ưu tiên hàng đầu lúc này là bù nước – điện giải (uống Oresol pha đúng tỷ lệ hoặc nước ấm). Ngoài ra, danh mục hiện có men vi sinh (Enterogermina) chứ không phải men tiêu hóa (enzyme), bạn có thể tham khảo chất hấp phụ độc tố (Smecta), men vi sinh hoặc Berberin dưới đây. Nếu có sốt cao, đau bụng dữ dội, nôn liên tục hoặc phân có nhầy máu, hãy đi khám ngay.",
+        triage_level: "GREEN",
+        warning_banner: null,
+        suggested_products: findDrugsByIds(["drug-31", "drug-32", "drug-34"]),
+        show_pharmacist_cta: false,
+      };
+    }
+
+    return {
+      reply:
+        "Với tình trạng tiêu chảy phân lỏng nhẹ không kèm sốt hay phân nhầy máu, ưu tiên quan trọng nhất là bù nước và điện giải (như Oresol) để tránh mất nước. Bạn có thể tham khảo chất hấp phụ độc tố bảo vệ niêm mạc ruột (Smecta), men vi sinh (Enterogermina) hoặc kẽm hỗ trợ đường ruột dưới đây. Nếu tiêu chảy kéo dài > 2 ngày, sốt hoặc đau bụng dữ dội, hãy đi khám bác sĩ.",
+      triage_level: "GREEN",
+      warning_banner: null,
+      suggested_products: findDrugsByIds(["drug-31", "drug-32", "drug-46"]),
+      show_pharmacist_cta: false,
+    };
+  }
+
+  if (
+    hasAnyKeyword(lower, ["ợ nóng", "ợ chua", "đầy hơi", "trào ngược", "khó tiêu", "đau dạ dày"])
   ) {
     return {
       reply:
@@ -408,6 +601,24 @@ export function getMockChatResponse(message: string): ChatResponse {
       triage_level: "GREEN",
       warning_banner: null,
       suggested_products: findDrugsByIds(["drug-28", "drug-24", "drug-29"]),
+      show_pharmacist_cta: false,
+    };
+  }
+
+  const asksDrowsyMedWhileDriving =
+    hasAnyKeyword(lower, ["chlorpheniramin", "chlorpheniramine"]) &&
+    hasAnyKeyword(lower, ["lái xe", "tỉnh táo", "xuyên đêm", "buồn ngủ"]);
+  const asksDecongestantLongTerm =
+    hasAnyKeyword(lower, ["otrivin", "xylometazoline", "naphazoline", "nazal", "xịt mũi"]) &&
+    hasAnyKeyword(lower, ["2 tuần", "hai tuần", "kéo dài", "liên tục"]);
+
+  if (asksDrowsyMedWhileDriving || asksDecongestantLongTerm) {
+    return {
+      reply:
+        "KHÔNG nên dùng Chlorpheniramin khi lái xe đường dài và KHÔNG được xịt Otrivin liên tục 2 tuần. Thứ nhất, Chlorpheniramin là thuốc kháng Histamin H1 thế hệ 1 gây buồn ngủ rất mạnh và giảm tập trung (hoàn toàn không giúp tỉnh táo), rất nguy hiểm khi lái xe xuyên đêm; nếu cần giảm hắt hơi khi lái xe, bạn nên chọn kháng Histamin H1 thế hệ 2 ít gây buồn ngủ hơn như Clarityne hoặc Aerius. Thứ hai, Otrivin là thuốc co mạch tại chỗ chỉ được dùng tối đa 3–5 ngày — nếu xịt liên tục 2 tuần sẽ gây nghẹt mũi hồi ứng (càng xịt càng nghẹt nặng hơn). Bạn nên dùng xịt rửa mũi nước biển sâu (như Sterimar) hằng ngày để làm thông thoáng an toàn nhé.",
+      triage_level: "GREEN",
+      warning_banner: null,
+      suggested_products: findDrugsByIds(["drug-37", "drug-39", "drug-20"]),
       show_pharmacist_cta: false,
     };
   }
