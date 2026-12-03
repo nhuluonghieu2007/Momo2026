@@ -1,0 +1,904 @@
+[
+  {
+    "id": "drug-01",
+    "stt": 1,
+    "name": "Panadol",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Paracetamol"
+    ],
+    "indication": "Hạ sốt, giảm đau thông thường.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800651/",
+      "https://www.mdpi.com/2227-9067/8/10/873"
+    ],
+    "price": 25000
+  },
+  {
+    "id": "drug-02",
+    "stt": 2,
+    "name": "Panadol Extra",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Paracetamol",
+      "Caffeine"
+    ],
+    "indication": "Giảm đau đầu, đau cơ mức độ vừa.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/22419320/"
+    ],
+    "price": 32000
+  },
+  {
+    "id": "drug-03",
+    "stt": 3,
+    "name": "Efferalgan 500mg",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Paracetamol"
+    ],
+    "indication": "Hạ sốt, giảm đau tác dụng nhanh.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800651/"
+    ],
+    "price": 48000
+  },
+  {
+    "id": "drug-04",
+    "stt": 4,
+    "name": "Efferalgan 150mg / 250mg",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Paracetamol"
+    ],
+    "indication": "Hạ sốt cho trẻ em (tính liều theo cân nặng).",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800651/",
+      "https://pubmed.ncbi.nlm.nih.gov/25236310/"
+    ],
+    "price": 45000
+  },
+  {
+    "id": "drug-05",
+    "stt": 5,
+    "name": "Hapacol 250 / 150",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Paracetamol"
+    ],
+    "indication": "Hạ sốt cho trẻ em.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800651/",
+      "https://pubmed.ncbi.nlm.nih.gov/25236310/"
+    ],
+    "price": 30000
+  },
+  {
+    "id": "drug-06",
+    "stt": 6,
+    "name": "Hapacol 650",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Paracetamol"
+    ],
+    "indication": "Hạ sốt, giảm đau cho người lớn.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800651/"
+    ],
+    "price": 22000
+  },
+  {
+    "id": "drug-07",
+    "stt": 7,
+    "name": "Siro Brufen",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Ibuprofen"
+    ],
+    "indication": "Hạ sốt, kháng viêm cho trẻ.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25236310/"
+    ],
+    "price": 65000
+  },
+  {
+    "id": "drug-08",
+    "stt": 8,
+    "name": "Siro Sotstop",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Ibuprofen"
+    ],
+    "indication": "Hạ sốt, kháng viêm cho trẻ. (Lưu ý: Cần dược sĩ bổ sung hoạt chất)",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25236310/"
+    ],
+    "price": 55000
+  },
+  {
+    "id": "drug-09",
+    "stt": 9,
+    "name": "Gel bôi Voltaren Emulgel",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Diclofenac diethylamine"
+    ],
+    "indication": "Giảm đau, kháng viêm tại chỗ do bong gân, chấn thương phần mềm.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26068955/",
+      "https://www.drugs.com/pro/voltaren-gel.html"
+    ],
+    "price": 95000
+  },
+  {
+    "id": "drug-10",
+    "stt": 10,
+    "name": "Alaxan",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Paracetamol",
+      "Ibuprofen"
+    ],
+    "indication": "Giảm đau cơ xương khớp, đau răng.",
+    "source_urls": [
+      "https://www.mdpi.com/2077-0383/15/5/2022"
+    ],
+    "price": 28000
+  },
+  {
+    "id": "drug-11",
+    "stt": 11,
+    "name": "Salonpas Gel / Cao dán Salonpas",
+    "category": "Nhóm hạ sốt, giảm đau, kháng viêm",
+    "active_ingredients": [
+      "Methyl salicylate",
+      "Menthol"
+    ],
+    "indication": "Giảm đau nhức cơ, mỏi vai gáy.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/20206780/"
+    ],
+    "price": 35000
+  },
+  {
+    "id": "drug-12",
+    "stt": 12,
+    "name": "Siro Prospan",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Cao khô lá thường xuân"
+    ],
+    "indication": "Long đờm, giảm ho an toàn cho cả trẻ nhỏ.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/41576988/"
+    ],
+    "price": 75000
+  },
+  {
+    "id": "drug-13",
+    "stt": 13,
+    "name": "Eugica",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Eucalyptol",
+      "Menthol",
+      "Tinh dầu gừng",
+      "Tinh dầu tần"
+    ],
+    "indication": "Giảm ho, làm ấm đường hô hấp.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/24829694/"
+    ],
+    "price": 30000
+  },
+  {
+    "id": "drug-14",
+    "stt": 14,
+    "name": "Exomuc 200mg",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Acetylcysteine"
+    ],
+    "indication": "Long đờm đường hô hấp.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31107966/"
+    ],
+    "price": 85000
+  },
+  {
+    "id": "drug-15",
+    "stt": 15,
+    "name": "Siro Atussin",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Dextromethorphan HBr",
+      "Chlorpheniramine maleate",
+      "Guaifenesin",
+      "Sodium citrate"
+    ],
+    "indication": "Giảm ho khan, ho do dị ứng.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25420096/"
+    ],
+    "price": 42000
+  },
+  {
+    "id": "drug-16",
+    "stt": 16,
+    "name": "Bisolvon 8mg",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Bromhexin hydrochloride"
+    ],
+    "indication": "Làm loãng đờm, hỗ trợ khạc đờm.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31107966/"
+    ],
+    "price": 45000
+  },
+  {
+    "id": "drug-17",
+    "stt": 17,
+    "name": "Strepsils",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "2,4-Dichlorobenzyl alcohol",
+      "Amylmetacresol"
+    ],
+    "indication": "Ức chế vi khuẩn/virus tại niêm mạc họng.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/21226813/"
+    ],
+    "price": 35000
+  },
+  {
+    "id": "drug-18",
+    "stt": 18,
+    "name": "Otrivin (0.05% / 0.1%)",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Xylometazoline hydrochloride"
+    ],
+    "indication": "Làm thông thoáng đường thở tức thì (nghẹt mũi).",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/19145344/"
+    ],
+    "price": 55000
+  },
+  {
+    "id": "drug-19",
+    "stt": 19,
+    "name": "Nazal Spray",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Naphazoline",
+      "Chlorpheniramine maleate"
+    ],
+    "indication": "Giảm nghẹt mũi, ngăn hắt hơi, chảy nước mũi (không dùng cho trẻ dưới 6 tuổi, không dùng liên tục quá 3–5 ngày).",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27748955/"
+    ],
+    "price": 120000
+  },
+  {
+    "id": "drug-20",
+    "stt": 20,
+    "name": "Xịt mũi Sterimar",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Sodium chloride"
+    ],
+    "indication": "Rửa mũi, vệ sinh xoang (nước biển đẳng trương/ưu trương).",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9475221/"
+    ],
+    "price": 110000
+  },
+  {
+    "id": "drug-21",
+    "stt": 21,
+    "name": "Xịt mũi Xisat",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Sodium chloride"
+    ],
+    "indication": "Rửa mũi, vệ sinh xoang (nước biển đẳng trương/ưu trương).",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9475221/"
+    ],
+    "price": 38000
+  },
+  {
+    "id": "drug-22",
+    "stt": 22,
+    "name": "Thuốc cốm Acemuc",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Acetylcysteine"
+    ],
+    "indication": "Tiêu chất nhầy, long đờm đặc.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/31107966/"
+    ],
+    "price": 68000
+  },
+  {
+    "id": "drug-23",
+    "stt": 23,
+    "name": "Betadine Gargle",
+    "category": "Nhóm hô hấp & Tai mũi họng",
+    "active_ingredients": [
+      "Povidone-iodine"
+    ],
+    "indication": "Sát khuẩn khoang miệng và họng.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986684/"
+    ],
+    "price": 72000
+  },
+  {
+    "id": "drug-24",
+    "stt": 24,
+    "name": "Phosphalugel",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Aluminum phosphate"
+    ],
+    "indication": "Trung hòa axit dịch vị dư thừa và tạo lớp màng keo bao phủ bảo vệ niêm mạc dạ dày.",
+    "source_urls": [
+      "https://www.researchgate.net/publication/239456471_A_Comparative_Study_of_the_Acid_Neutralizing_Capacity_of_Various_Commercially_Available_Antacid_Formulations_in_Libya"
+    ],
+    "price": 115000
+  },
+  {
+    "id": "drug-25",
+    "stt": 25,
+    "name": "Yumangel",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Almagate"
+    ],
+    "indication": "Trung hòa nhanh axit dạ dày, nâng pH dịch vị và làm giảm hoạt tính ăn mòn của men pepsin.",
+    "source_urls": [
+      "https://www.researchgate.net/publication/239456471_A_Comparative_Study_of_the_Acid_Neutralizing_Capacity_of_Various_Commercially_Available_Antacid_Formulations_in_Libya"
+    ],
+    "price": 95000
+  },
+  {
+    "id": "drug-26",
+    "stt": 26,
+    "name": "Maalox",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Aluminum hydroxide",
+      "Magnesium hydroxide",
+      "Simethicone"
+    ],
+    "indication": "Trung hòa acid dạ dày.",
+    "source_urls": [
+      "https://www.researchgate.net/publication/239456471_A_Comparative_Study_of_the_Acid_Neutralizing_Capacity_of_Various_Commercially_Available_Antacid_Formulations_in_Libya"
+    ],
+    "price": 45000
+  },
+  {
+    "id": "drug-27",
+    "stt": 27,
+    "name": "Kremil-S",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Aluminum hydroxide",
+      "Magnesium hydroxide",
+      "Simethicone"
+    ],
+    "indication": "Trung hòa axit dịch vị, giảm đầy hơi, chướng bụng.",
+    "source_urls": [
+      "https://www.researchgate.net/publication/239456471_A_Comparative_Study_of_the_Acid_Neutralizing_Capacity_of_Various_Commercially_Available_Antacid_Formulations_in_Libya"
+    ],
+    "price": 32000
+  },
+  {
+    "id": "drug-28",
+    "stt": 28,
+    "name": "Gaviscon",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Sodium alginate",
+      "Sodium bicarbonate",
+      "Calcium carbonate"
+    ],
+    "indication": "Giảm nhanh triệu chứng trào ngược dạ dày - thực quản như ợ nóng, ợ chua, khó tiêu, nóng rát ngực.",
+    "source_urls": [
+      "https://onlinelibrary.wiley.com/doi/full/10.1111/apt.13334"
+    ],
+    "price": 145000
+  },
+  {
+    "id": "drug-29",
+    "stt": 29,
+    "name": "Air-X",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Simethicone"
+    ],
+    "indication": "Trị đầy hơi, chướng bụng.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/11750242/"
+    ],
+    "price": 28000
+  },
+  {
+    "id": "drug-30",
+    "stt": 30,
+    "name": "Motilium-M",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Domperidone"
+    ],
+    "indication": "Tránh ứ đọng thức ăn, chống nôn.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/17445012/"
+    ],
+    "price": 55000
+  },
+  {
+    "id": "drug-31",
+    "stt": 31,
+    "name": "Smecta",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Diosmectite"
+    ],
+    "indication": "Hấp phụ độc tố, vi khuẩn, virus trong lòng ruột và củng cố lớp chất nhầy bảo vệ niêm mạc tiêu hóa.",
+    "source_urls": [
+      "https://www.cochrane.org/evidence/CD011526_smectite-treating-children-acute-diarrhoea"
+    ],
+    "price": 110000
+  },
+  {
+    "id": "drug-32",
+    "stt": 32,
+    "name": "Enterogermina",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Bacillus clausii spores"
+    ],
+    "indication": "Kháng axit dịch vị tiến vào ruột, tái lập cân bằng hệ vi sinh và ức chế hại khuẩn.",
+    "source_urls": [
+      "https://www.mdpi.com/2072-6643/10/8/1074"
+    ],
+    "price": 165000
+  },
+  {
+    "id": "drug-33",
+    "stt": 33,
+    "name": "Imodium",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Loperamide HCl"
+    ],
+    "indication": "Cầm tiêu chảy.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/17388664/"
+    ],
+    "price": 35000
+  },
+  {
+    "id": "drug-34",
+    "stt": 34,
+    "name": "Berberin",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Berberine chloride"
+    ],
+    "indication": "Hỗ trợ điều trị tiêu chảy, viêm ruột, ức chế vi khuẩn gây bệnh đường ruột nhẹ.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/32048394/"
+    ],
+    "price": 20000
+  },
+  {
+    "id": "drug-35",
+    "stt": 35,
+    "name": "Duphalac",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Lactulose"
+    ],
+    "indication": "Hỗ trợ điều trị táo bón.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/20614453/"
+    ],
+    "price": 98000
+  },
+  {
+    "id": "drug-36",
+    "stt": 36,
+    "name": "Sorbitol 5g",
+    "category": "Nhóm tiêu hóa",
+    "active_ingredients": [
+      "Sorbitol"
+    ],
+    "indication": "Kích thích tiết mật hỗ trợ tiêu hóa.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/2178304/"
+    ],
+    "price": 25000
+  },
+  {
+    "id": "drug-37",
+    "stt": 37,
+    "name": "Clarityne",
+    "category": "Nhóm chống dị ứng (Kháng Histamin H1)",
+    "active_ingredients": [
+      "Loratadine"
+    ],
+    "indication": "Giảm triệu chứng do viêm mũi dị ứng.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/10959038/"
+    ],
+    "price": 92000
+  },
+  {
+    "id": "drug-38",
+    "stt": 38,
+    "name": "Zyrtec",
+    "category": "Nhóm chống dị ứng (Kháng Histamin H1)",
+    "active_ingredients": [
+      "Cetirizine dihydrochloride"
+    ],
+    "indication": "Giảm triệu chứng do viêm mũi dị ứng.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/10959038/"
+    ],
+    "price": 85000
+  },
+  {
+    "id": "drug-39",
+    "stt": 39,
+    "name": "Aerius",
+    "category": "Nhóm chống dị ứng (Kháng Histamin H1)",
+    "active_ingredients": [
+      "Desloratadine"
+    ],
+    "indication": "Giảm triệu chứng do viêm mũi dị ứng.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/17269923/"
+    ],
+    "price": 115000
+  },
+  {
+    "id": "drug-40",
+    "stt": 40,
+    "name": "Chlorpheniramine 4mg",
+    "category": "Nhóm chống dị ứng (Kháng Histamin H1)",
+    "active_ingredients": [
+      "Chlorpheniramine maleate"
+    ],
+    "indication": "Giúp cầm chảy nước mũi và giảm ngứa nhanh.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/11815061/"
+    ],
+    "price": 15000
+  },
+  {
+    "id": "drug-41",
+    "stt": 41,
+    "name": "Enervon-C",
+    "category": "Nhóm vitamin và khoáng chất (dạng thuốc)",
+    "active_ingredients": [
+      "Ascorbic acid (Vit C)",
+      "B-complex"
+    ],
+    "indication": "Bổ sung vitamin C & nhóm B, giảm mệt mỏi.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019700/"
+    ],
+    "price": 32000
+  },
+  {
+    "id": "drug-42",
+    "stt": 42,
+    "name": "Plusssz",
+    "category": "Nhóm vitamin và khoáng chất (dạng thuốc)",
+    "active_ingredients": [
+      "Ascorbic acid (Vit C)",
+      "B-complex"
+    ],
+    "indication": "Bổ sung vitamin C & nhóm B, giảm mệt mỏi.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7019700/"
+    ],
+    "price": 38000
+  },
+  {
+    "id": "drug-43",
+    "stt": 43,
+    "name": "Neurobion",
+    "category": "Nhóm vitamin và khoáng chất (dạng thuốc)",
+    "active_ingredients": [
+      "Thiamine (B1)",
+      "Pyridoxine (B6)",
+      "Cyanocobalamin (B12)"
+    ],
+    "indication": "Hỗ trợ giảm đau thần kinh ngoại biên.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8294980/"
+    ],
+    "price": 62000
+  },
+  {
+    "id": "drug-44",
+    "stt": 44,
+    "name": "Tardyferon B9",
+    "category": "Nhóm vitamin và khoáng chất (dạng thuốc)",
+    "active_ingredients": [
+      "Ferrous sulfate",
+      "Folic acid"
+    ],
+    "indication": "Phòng và trị thiếu máu thiếu sắt.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747145/"
+    ],
+    "price": 115000
+  },
+  {
+    "id": "drug-45",
+    "stt": 45,
+    "name": "Calcium Corbiere",
+    "category": "Nhóm vitamin và khoáng chất (dạng thuốc)",
+    "active_ingredients": [
+      "Calcium glucoheptonate",
+      "Ascorbic acid (Vit C)",
+      "Nicotinamide (Vit PP)"
+    ],
+    "indication": "Bổ sung canxi dạng ống uống.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26510847/"
+    ],
+    "price": 135000
+  },
+  {
+    "id": "drug-46",
+    "stt": 46,
+    "name": "Farzincol",
+    "category": "Nhóm vitamin và khoáng chất (dạng thuốc)",
+    "active_ingredients": [
+      "Zinc gluconate"
+    ],
+    "indication": "Bổ sung kẽm, hỗ trợ trị tiêu chảy.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/27996088/"
+    ],
+    "price": 25000
+  },
+  {
+    "id": "drug-47",
+    "stt": 47,
+    "name": "Enat 400",
+    "category": "Nhóm vitamin và khoáng chất (dạng thuốc)",
+    "active_ingredients": [
+      "Alpha-tocopherol (Vit E)"
+    ],
+    "indication": "Bảo vệ khỏi các tác nhân lão hóa và tổn thương mô.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3997530/"
+    ],
+    "price": 125000
+  },
+  {
+    "id": "drug-48",
+    "stt": 48,
+    "name": "Betadine 10%",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Povidone-iodine"
+    ],
+    "indication": "Sát khuẩn da, niêm mạc và vết thương ngoài da.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28218395/"
+    ],
+    "price": 45000
+  },
+  {
+    "id": "drug-49",
+    "stt": 49,
+    "name": "Cồn 70 độ",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Ethanol 70%"
+    ],
+    "indication": "Sát khuẩn vết thương ngoài da, trầy xước.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28218395/"
+    ],
+    "price": 12000
+  },
+  {
+    "id": "drug-50",
+    "stt": 50,
+    "name": "Oxy già 3%",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Hydrogen peroxide 3%"
+    ],
+    "indication": "Làm sạch ban đầu vết thương bẩn có mủ, mô hoại tử (cần rửa lại bằng nước muối sinh lý, không dùng cho vết thương đang lên mô hạt).",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28218395/"
+    ],
+    "price": 10000
+  },
+  {
+    "id": "drug-51",
+    "stt": 51,
+    "name": "Bepanthen Balm",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Dexpanthenol (Provitamin B5)"
+    ],
+    "indication": "Hăm tã, dưỡng ẩm và phục hồi da.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/28551721/"
+    ],
+    "price": 68000
+  },
+  {
+    "id": "drug-52",
+    "stt": 52,
+    "name": "Biafine",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Trolamine"
+    ],
+    "indication": "Giữ ẩm sâu và kích thích tái tạo mô hạt làm lành da bỏng nông.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/16955323/"
+    ],
+    "price": 135000
+  },
+  {
+    "id": "drug-53",
+    "stt": 53,
+    "name": "Nizoral Cream",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Ketoconazole"
+    ],
+    "indication": "Tiêu diệt nấm da, hắc lào, lang ben.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/25090020/"
+    ],
+    "price": 52000
+  },
+  {
+    "id": "drug-54",
+    "stt": 54,
+    "name": "Canesten Cream",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Clotrimazole"
+    ],
+    "indication": "Nấm kẽ chân, nấm ngoài da.",
+    "source_urls": [],
+    "price": 65000
+  },
+  {
+    "id": "drug-55",
+    "stt": 55,
+    "name": "Acyclovir 5% Cream",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Acyclovir"
+    ],
+    "indication": "Ngăn virus Herpes nhân lên ở giai đoạn sớm.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/11959586/"
+    ],
+    "price": 22000
+  },
+  {
+    "id": "drug-56",
+    "stt": 56,
+    "name": "Tetracycline 1% Ointment",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Tetracycline hydrochloride"
+    ],
+    "indication": "Ngăn nhiễm khuẩn vết trầy nông.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/16879248/"
+    ],
+    "price": 15000
+  },
+  {
+    "id": "drug-57",
+    "stt": 57,
+    "name": "Remos IB",
+    "category": "Nhóm dùng ngoài da",
+    "active_ingredients": [
+      "Crotamiton",
+      "Allantoin",
+      "Menthol"
+    ],
+    "indication": "Cắt tín hiệu ngứa trên da, làm mát tức thì và kích thích phục hồi vùng da bị côn trùng đốt.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/16053482/"
+    ],
+    "price": 52000
+  },
+  {
+    "id": "drug-58",
+    "stt": 58,
+    "name": "Natri Clorid 0,9%",
+    "category": "Nhóm nhãn khoa",
+    "active_ingredients": [
+      "Sodium chloride"
+    ],
+    "indication": "Rửa mắt, làm sạch bụi bẩn, làm dịu khô mắt nhẹ.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26905373/"
+    ],
+    "price": 8000
+  },
+  {
+    "id": "drug-59",
+    "stt": 59,
+    "name": "Refresh Tears",
+    "category": "Nhóm nhãn khoa",
+    "active_ingredients": [
+      "Carboxymethylcellulose sodium"
+    ],
+    "indication": "Nước mắt nhân tạo, bôi trơn và giảm khô rát mắt.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26905373/"
+    ],
+    "price": 75000
+  },
+  {
+    "id": "drug-60",
+    "stt": 60,
+    "name": "Systane Ultra",
+    "category": "Nhóm nhãn khoa",
+    "active_ingredients": [
+      "PEG 400",
+      "Propylene glycol"
+    ],
+    "indication": "Nước mắt nhân tạo giữ ẩm kéo dài cho mắt khô vừa đến nặng.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26905373/"
+    ],
+    "price": 98000
+  },
+  {
+    "id": "drug-61",
+    "stt": 61,
+    "name": "Sanlein 0.1%",
+    "category": "Nhóm nhãn khoa",
+    "active_ingredients": [
+      "Sodium hyaluronate"
+    ],
+    "indication": "Phục hồi tổn thương biểu mô giác mạc, giữ ẩm mắt.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/26905373/"
+    ],
+    "price": 88000
+  },
+  {
+    "id": "drug-62",
+    "stt": 62,
+    "name": "New V.Rohto",
+    "category": "Nhóm nhãn khoa",
+    "active_ingredients": [
+      "Panthenol",
+      "Pyridoxine (B6)",
+      "Potassium L-aspartate",
+      "Dipotassium glycyrrhizinate",
+      "Chlorpheniramine maleate",
+      "Tetrahydrozoline HCl"
+    ],
+    "indication": "Giảm mỏi mắt, xung huyết kết mạc (đỏ mắt), ngứa mắt.",
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/22814140/"
+    ],
+    "price": 52000
+  }
+]
