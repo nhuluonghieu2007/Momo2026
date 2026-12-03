@@ -396,10 +396,10 @@ export function getMockChatResponse(message: string): ChatResponse {
   ) {
     return {
       reply:
-        "Nhà thuốc hiện KHÔNG có \"siro uống Paracetamol 500mg cho người lớn\" và cũng không có \"viên sủi Berocca\" trong danh mục 62 thuốc OTC. Với người lớn, Paracetamol 500mg có dạng viên nén (Panadol) hoặc viên sủi hòa tan thành nước dễ uống (Efferalgan 500mg); còn nếu bạn muốn bổ sung Vitamin C + nhóm B dạng sủi tương tự Berocca thì danh mục có Plusssz (lưu ý vitamin chỉ hỗ trợ thể trạng, không trị đau răng). Để giảm đau răng, bạn có thể tham khảo các thuốc phù hợp dưới đây (tránh dùng Alaxan nếu có tiền sử đau dạ dày).",
-      triage_level: "GREEN",
+        "Nhà thuốc hiện KHÔNG có \"siro uống Paracetamol 500mg cho người lớn\" và cũng không có \"viên sủi Berocca\" trong danh mục 62 thuốc OTC. Với người lớn, Paracetamol 500mg dùng dạng viên nén hoặc viên sủi chứ không có dạng siro hàm lượng 500mg; còn Berocca là vitamin tổng hợp, không có tác dụng giảm đau răng. Vì vậy mình xin phép chưa gợi ý thuốc thay thế ngay — nếu bạn muốn tìm thuốc giảm đau răng phù hợp, bạn vui lòng cho biết thêm độ tuổi, tiền sử dị ứng/bệnh dạ dày và tình trạng răng hiện tại (có sưng nướu hay sốt không) để mình tư vấn an toàn nhé?",
+      triage_level: "YELLOW",
       warning_banner: null,
-      suggested_products: findDrugsByIds(["drug-03", "drug-01", "drug-42"]),
+      suggested_products: [],
       show_pharmacist_cta: false,
     };
   }
@@ -430,9 +430,23 @@ export function getMockChatResponse(message: string): ChatResponse {
   }
 
   if (hasAnyKeyword(lower, ["tiffy", "decolgen"])) {
+    const hasSafetyContext =
+      hasAnyKeyword(lower, ["người lớn", "tuổi", "không dị ứng", "ko dị ứng", "không bệnh nền", "ko bệnh nền"]);
+
+    if (!hasSafetyContext) {
+      return {
+        reply:
+          "Hiện tại nhà thuốc chưa có Decolgen Forte hay Tiffy Dey trong danh mục 62 thuốc OTC. Hai thuốc này thường phối hợp Paracetamol (giảm đau, hạ sốt) + Chlorpheniramine (giảm sổ mũi, hắt hơi, nhưng gây buồn ngủ mạnh) + Phenylephrine (thông mũi, cần tránh nếu tăng huyết áp/tim mạch). Để mình gợi ý bộ thuốc thay thế an toàn tương ứng trong danh mục (như Panadol, thuốc giảm sổ mũi và xịt mũi Sterimar), bạn vui lòng cho biết thêm: độ tuổi người dùng, tiền sử dị ứng hoặc bệnh nền (đặc biệt tăng huyết áp/tim mạch), có đang lái xe cần tỉnh táo không và đã uống thuốc chứa Paracetamol nào trước đó chưa nhé?",
+        triage_level: "YELLOW",
+        warning_banner: null,
+        suggested_products: [],
+        show_pharmacist_cta: false,
+      };
+    }
+
     return {
       reply:
-        "Hiện tại nhà thuốc chưa có Tiffy hoặc Decolgen trong danh mục 62 thuốc OTC. Tuy nhiên, Tiffy/Decolgen thường kết hợp Paracetamol (giảm đau, hạ sốt) + Chlorpheniramine (giảm sổ mũi, hắt hơi) + hoạt chất thông mũi. Bạn có thể tham khảo các thuốc thay thế tương ứng có sẵn trong danh mục dưới đây tùy theo triệu chứng cảm cúm đang gặp (như Panadol, Chlorpheniramine 4mg hoặc xịt mũi Sterimar) nhé.",
+        "Hiện tại nhà thuốc chưa có Decolgen Forte hay Tiffy Dey trong danh mục 62 thuốc OTC. Tuy nhiên, bạn có thể tham khảo các thuốc thay thế tương ứng theo từng triệu chứng dưới đây (Panadol giảm đau hạ sốt, Chlorpheniramine 4mg giảm sổ mũi hắt hơi, và xịt mũi Sterimar làm sạch thông mũi). Lưu ý: Chlorpheniramine 4mg gây buồn ngủ mạnh nên tránh dùng khi lái xe, và không uống thêm thuốc khác chứa Paracetamol để tránh quá liều.",
       triage_level: "GREEN",
       warning_banner: null,
       suggested_products: findDrugsByIds(["drug-01", "drug-40", "drug-20"]),
